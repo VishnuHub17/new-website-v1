@@ -9,6 +9,7 @@ import { Button } from '../components/Button';
 import { SectionHeader } from '../components/SectionHeader';
 import { RoadmapCard } from '../components/RoadmapCard';
 import { FAQ } from '../components/FAQ';
+import { RotatingRole } from '../components/RotatingRole';
 
 const HOME_FAQ = [
   {
@@ -169,10 +170,10 @@ export default function HomePage() {
             <span className="text-violet">Start the course →</span>
           </Link>
 
-          <h1 className="mt-7 text-[44px] sm:text-[62px] lg:text-[72px] font-semibold tracking-[-0.045em] leading-[1.02] text-ink max-w-[820px] mx-auto">
-            Become an <span className="text-violet">FDE</span>
+          <h1 className="mt-7 text-[44px] sm:text-[62px] lg:text-[72px] font-semibold tracking-[-0.045em] leading-[1.02] text-ink max-w-[920px] mx-auto">
+            <RotatingRole />
             <br />
-            one step at a time.
+            <span aria-hidden="true">one step at a time.</span>
           </h1>
 
           <p className="mt-5 text-[17px] sm:text-[18.5px] text-[#4A4A55] max-w-[540px] mx-auto leading-relaxed">

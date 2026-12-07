@@ -82,4 +82,45 @@
   .animate-marquee-right {
     animation: none;
   }
+  .rot-slot,
+  .rot-word {
+    transition: none !important;
+  }
+}
+
+.rot-slot {
+  display: inline-block;
+  position: relative;
+  vertical-align: bottom;
+  height: 1.1em;
+  color: #5B4BF0;
+  transition: width 0.7s cubic-bezier(0.6, 0, 0.2, 1);
+  text-align: left;
+}
+
+.rot-word {
+  position: absolute;
+  left: 0;
+  top: 0;
+  white-space: nowrap;
+  font-weight: 600;
+  opacity: 0;
+  transform: translateY(40%);
+  filter: blur(10px);
+  transition:
+    opacity 0.7s cubic-bezier(0.6, 0, 0.2, 1),
+    transform 0.7s cubic-bezier(0.6, 0, 0.2, 1),
+    filter 0.7s cubic-bezier(0.6, 0, 0.2, 1);
+}
+
+.rot-word.on {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0px);
+}
+
+.rot-word.off {
+  opacity: 0;
+  transform: translateY(-40%);
+  filter: blur(10px);
 }
